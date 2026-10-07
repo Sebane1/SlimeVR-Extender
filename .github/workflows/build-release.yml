@@ -65,7 +65,7 @@ jobs:
           repository: Sebane1/SlimeVR-Server
           ref: main-extended
           fetch-depth: 0
-          submodules: false
+          submodules: recursive
 
       - name: Checkout SlimeVR-Extender
         uses: actions/checkout@v6

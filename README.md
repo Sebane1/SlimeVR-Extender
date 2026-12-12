@@ -7,6 +7,7 @@ Extra bones added:
 - Tail Tracking
 - Bust Tracking
 - Left And Right Posterior
+- Hair Tracking
 
 ### Usage:
 
